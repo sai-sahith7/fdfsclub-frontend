@@ -5,6 +5,10 @@ import { MAX_ACTIVE_ALERTS } from '@/api/alerts'
 
 const FAQS = [
   {
+    q: 'How do I get a reminder when movie ticket booking opens?',
+    a: 'Create a free alert on FDFSClub for your movie, date and theatres. We send a Telegram message or email with the booking link as soon as booking opens.',
+  },
+  {
     q: 'How quickly will I hear about tickets?',
     a: 'We check your alerts every few minutes, day and night, and message you as soon as tickets open for a matching show.',
   },

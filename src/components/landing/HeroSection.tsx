@@ -48,7 +48,7 @@ export default function HeroSection() {
             fontSize: 'clamp(15px, 2vw, 18px)', color: 'var(--text2)', maxWidth: 540, margin: '0 auto 48px',
             lineHeight: 1.6, fontWeight: 400
           }}>
-            Pick a movie, a date and your theatres. We'll message you when tickets open.
+            Pick a movie, a date and your theatres. We'll message you when tickets open. Free movie ticket alerts and booking reminders in India.
           </p>
 
           <div style={{ display: 'flex', gap: 16, justifyContent: 'center', flexWrap: 'wrap' }}>

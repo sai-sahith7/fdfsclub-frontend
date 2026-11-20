@@ -61,8 +61,14 @@ export default function LandingPage() {
         <p>FDFSClub isn't affiliated with any ticketing site. We only tell you when tickets open.</p>
         <p style={{ marginTop: 8 }}>
           FDFSClub is open source.{' '}
-          <a href="https://github.com/sai-sahith7/fdfsclub-frontend" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text2)', textDecoration: 'underline' }}>
+          <a href="https://github.com/sai-sahith7/fdfsclub-backend" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text2)', textDecoration: 'underline' }}>
             Contribute on GitHub
+          </a>
+        </p>
+        <p style={{ marginTop: 8 }}>
+          Follow us on{' '}
+          <a href="https://x.com/FDFSClubIn" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--text2)', textDecoration: 'underline' }}>
+            X (Twitter)
           </a>
         </p>
       </footer>
