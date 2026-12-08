@@ -22,6 +22,12 @@ export default function AppLayout() {
     const path = location.pathname.toLowerCase().replace(/\/+$/, '') || '/'
     const page = path === '/' ? null : PAGE_TITLES[path] ?? 'Page not found'
     document.title = page ? `${page} · FDFSClub` : DEFAULT_TITLE
+    if (!PAGE_TITLES[path]) return
+    const robots = document.createElement('meta')
+    robots.name = 'robots'
+    robots.content = 'noindex, nofollow'
+    document.head.appendChild(robots)
+    return () => robots.remove()
   }, [location.pathname])
 
   return (

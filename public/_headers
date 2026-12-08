@@ -11,6 +11,18 @@
 /googleToken
   X-Robots-Tag: noindex, nofollow
 
+/dashboard
+  X-Robots-Tag: noindex, nofollow
+
+/create
+  X-Robots-Tag: noindex, nofollow
+
+/telegram
+  X-Robots-Tag: noindex, nofollow
+
+/profile
+  X-Robots-Tag: noindex, nofollow
+
 /llms.txt
   Content-Type: text/plain; charset=utf-8
 

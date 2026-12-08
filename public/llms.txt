@@ -54,7 +54,7 @@ Bot commands: /new (set up an alert), /search <movie> (find a movie), /alerts (s
 
 ## Source code
 
-FDFSClub is open source. Contributions are welcome.
+FDFSClub is open source. Contributions are welcome. It is built and maintained by Sai Sahith Bonugala. For any queries, reach out on LinkedIn (https://www.linkedin.com/in/sai-sahith/) or GitHub (https://github.com/sai-sahith7).
 
 - Web app: https://github.com/sai-sahith7/fdfsclub-frontend
 - API and workers: https://github.com/sai-sahith7/fdfsclub-backend
